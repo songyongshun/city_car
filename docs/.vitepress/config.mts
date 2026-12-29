@@ -23,7 +23,9 @@ export default defineConfig({
           items: [
             { text: 'Chapter 01：开源代码包分析报告', link: '/courses/chapter-01' },
             { text: 'Chapter 02：百度智能小车硬件元件与执行逻辑分析', link: '/courses/chapter-02' },
-            { text: 'Chapter 03：尝试启动百度智能小车', link: '/courses/chapter-03' }
+            { text: 'Chapter 03：尝试启动百度智能小车', link: '/courses/chapter-03' },
+            { text: 'Chapter 04：如何进行开发', link: '/courses/chapter-04' },
+            { text: 'Chapter 05：摄像头的调试', link: '/courses/chapter-05' }
           ]
         }
       ],
